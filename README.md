@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey, I'm BeaconFrench
 
-<!--
-**BeaconFrench/BeaconFrench** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First, solve the problem. Then write the code. Data engineer.
 
-Here are some ideas to get you started:
+I'm a data engineer. Open source believer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Who am I
+
+- 🔭 Currently building a Rust rewrite of something
+- 📍 Based in Belo Horizonte
+- 💬 Ask me about type systems
+
+## Toolbox
+
+- SQL & PostgreSQL, Swift, C++, Haskell, SQL
+
+## Off-screen
+
+- Loves cycling and language learning
+- Collecting hobbies faster than time
